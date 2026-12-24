@@ -1,0 +1,19 @@
+[package]
+name = "iqson"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Client for the IQ Son API: ask AI models, stream answers, list models and read your wallet balance."
+license = "MIT"
+repository = "https://github.com/iqsonai/iqson-rust"
+homepage = "https://iqson.ai/developer"
+documentation = "https://docs.rs/iqson"
+readme = "README.md"
+keywords = ["iqson", "ai", "llm", "chat", "api"]
+categories = ["api-bindings"]
+authors = ["IQ Son <support@iqson.ai>"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
